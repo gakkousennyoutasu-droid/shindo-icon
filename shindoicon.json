@@ -1,0 +1,328 @@
+{
+    "my":{
+        "10":{
+            "name": "震度1",
+            "url": "https://raw.githubusercontent.com/gakkousennyoutasu-droid/shindo-icon/refs/heads/main/my/shindo/my_shindo_10.png",
+            "sokuhouURL": "https://raw.githubusercontent.com/gakkousennyoutasu-droid/shindo-icon/refs/heads/main/my/sokuhou/my_sokuhou_10.png",
+            "shindo": "1",
+            "code": 10,
+            "zIndex": 150
+        },
+        "20":{
+            "name": "震度2",
+            "url": "https://raw.githubusercontent.com/gakkousennyoutasu-droid/shindo-icon/refs/heads/main/my/shindo/my_shindo_20.png",
+            "sokuhouURL": "https://raw.githubusercontent.com/gakkousennyoutasu-droid/shindo-icon/refs/heads/main/my/sokuhou/my_sokuhou_20.png",
+            "shindo": "2",
+            "code": 20,
+            "zIndex": 200
+        },
+        "30":{
+            "name": "震度3",
+            "url": "https://raw.githubusercontent.com/gakkousennyoutasu-droid/shindo-icon/refs/heads/main/my/shindo/my_shindo_30.png",
+            "sokuhouURL": "https://raw.githubusercontent.com/gakkousennyoutasu-droid/shindo-icon/refs/heads/main/my/sokuhou/my_sokuhou_30.png",
+            "shindo": "3",
+            "code": 30,
+            "zIndex": 300
+        },
+        "40":{
+            "name": "震度4",
+            "url": "https://raw.githubusercontent.com/gakkousennyoutasu-droid/shindo-icon/refs/heads/main/my/shindo/my_shindo_40.png",
+            "sokuhouURL": "https://raw.githubusercontent.com/gakkousennyoutasu-droid/shindo-icon/refs/heads/main/my/sokuhou/my_sokuhou_40.png",
+            "shindo": "4",
+            "code": 40,
+            "zIndex": 400
+        },
+        "45":{
+            "name": "震度5弱",
+            "url": "https://raw.githubusercontent.com/gakkousennyoutasu-droid/shindo-icon/refs/heads/main/my/shindo/my_shindo_45.png",
+            "sokuhouURL": "https://raw.githubusercontent.com/gakkousennyoutasu-droid/shindo-icon/refs/heads/main/my/sokuhou/my_sokuhou_45.png",
+            "shindo": "5-",
+            "code": 45,
+            "zIndex": 500
+        },
+        "46":{
+            "name": "震度5弱以上と推定",
+            "url": "https://raw.githubusercontent.com/gakkousennyoutasu-droid/shindo-icon/refs/heads/main/my/shindo/my_shindo_46.png",
+            "sokuhouURL": "https://raw.githubusercontent.com/gakkousennyoutasu-droid/shindo-icon/refs/heads/main/my/sokuhou/my_sokuhou_46.png",
+            "shindo": "5",
+            "code": 46,
+            "zIndex": 530
+        },
+        "50":{
+            "name": "震度5強",
+            "url": "https://raw.githubusercontent.com/gakkousennyoutasu-droid/shindo-icon/refs/heads/main/my/shindo/my_shindo_50.png",
+            "sokuhouURL": "https://raw.githubusercontent.com/gakkousennyoutasu-droid/shindo-icon/refs/heads/main/my/sokuhou/my_sokuhou_50.png",
+            "shindo": "5+",
+            "code": 50,
+            "zIndex": 550
+        },
+        "55":{
+            "name": "震度6弱",
+            "url": "https://raw.githubusercontent.com/gakkousennyoutasu-droid/shindo-icon/refs/heads/main/my/shindo/my_shindo_55.png",
+            "sokuhouURL": "https://raw.githubusercontent.com/gakkousennyoutasu-droid/shindo-icon/refs/heads/main/my/sokuhou/my_sokuhou_55.png",
+            "shindo": "6-",
+            "code": 55,
+            "zIndex": 600
+        },
+        "60":{
+            "name": "震度6強",
+            "url": "https://raw.githubusercontent.com/gakkousennyoutasu-droid/shindo-icon/refs/heads/main/my/shindo/my_shindo_60.png",
+            "sokuhouURL": "https://raw.githubusercontent.com/gakkousennyoutasu-droid/shindo-icon/refs/heads/main/my/sokuhou/my_sokuhou_60.png",
+            "shindo": "6+",
+            "code": 60,
+            "zIndex": 650
+        },
+        "70":{
+            "name": "震度7",
+            "url": "https://raw.githubusercontent.com/gakkousennyoutasu-droid/shindo-icon/refs/heads/main/my/shindo/my_shindo_70.png",
+            "sokuhouURL": "https://raw.githubusercontent.com/gakkousennyoutasu-droid/shindo-icon/refs/heads/main/my/sokuhou/my_sokuhou_70.png",
+            "shindo": "7",
+            "code": 70,
+            "zIndex": 700
+        },
+        "0":{
+            "name": "未入電",
+            "url": "https://raw.githubusercontent.com/gakkousennyoutasu-droid/shindo-icon/refs/heads/main/my/shindo/my_shindo_0.png",
+            "sokuhouURL": null,
+            "shindo": null,
+            "code": 0,
+            "zIndex": 130
+        },
+        "-1":{
+            "name": "不明",
+            "url": "https://raw.githubusercontent.com/gakkousennyoutasu-droid/shindo-icon/refs/heads/main/my/shindo/my_shindo_-1.png",
+            "sokuhouURL": null,
+            "shindo": null,
+            "code": -1,
+            "zIndex": 100
+        },
+        "singen_1":{
+            "name": "震源地",
+            "url": "https://raw.githubusercontent.com/gakkousennyoutasu-droid/shindo-icon/refs/heads/main/my/singen/my_singen_1.png",
+            "sokuhouURL": null,
+            "shindo": null,
+            "code": null,
+            "zIndex": 800
+        },
+        "singen_2":{
+            "name": "震源地",
+            "url": "https://raw.githubusercontent.com/gakkousennyoutasu-droid/shindo-icon/refs/heads/main/my/singen/my_singen_2.png",
+            "sokuhouURL": null,
+            "shindo": null,
+            "code": null,
+            "zIndex": 800
+        }
+    },
+    "theme1":{
+        "10":{
+            "name": "震度1",
+            "url": "https://raw.githubusercontent.com/gakkousennyoutasu-droid/shindo-icon/refs/heads/main/theme1/shindo/theme1_shindo_10.png",
+            "sokuhouURL": "https://raw.githubusercontent.com/gakkousennyoutasu-droid/shindo-icon/refs/heads/main/theme1/sokuhou/theme1_sokuhou_10.png",
+            "shindo": "1",
+            "code": 10,
+            "zIndex": 150
+        },
+        "20":{
+            "name": "震度2",
+            "url": "https://raw.githubusercontent.com/gakkousennyoutasu-droid/shindo-icon/refs/heads/main/theme1/shindo/theme1_shindo_20.png",
+            "sokuhouURL": "https://raw.githubusercontent.com/gakkousennyoutasu-droid/shindo-icon/refs/heads/main/theme1/sokuhou/theme1_sokuhou_20.png",
+            "shindo": "2",
+            "code": 20,
+            "zIndex": 200
+        },
+        "30":{
+            "name": "震度3",
+            "url": "https://raw.githubusercontent.com/gakkousennyoutasu-droid/shindo-icon/refs/heads/main/theme1/shindo/theme1_shindo_30.png",
+            "sokuhouURL": "https://raw.githubusercontent.com/gakkousennyoutasu-droid/shindo-icon/refs/heads/main/theme1/sokuhou/theme1_sokuhou_30.png",
+            "shindo": "3",
+            "code": 30,
+            "zIndex": 300
+        },
+        "40":{
+            "name": "震度4",
+            "url": "https://raw.githubusercontent.com/gakkousennyoutasu-droid/shindo-icon/refs/heads/main/theme1/shindo/theme1_shindo_40.png",
+            "sokuhouURL": "https://raw.githubusercontent.com/gakkousennyoutasu-droid/shindo-icon/refs/heads/main/theme1/sokuhou/theme1_sokuhou_40.png",
+            "shindo": "4",
+            "code": 40,
+            "zIndex": 400
+        },
+        "45":{
+            "name": "震度5弱",
+            "url": "https://raw.githubusercontent.com/gakkousennyoutasu-droid/shindo-icon/refs/heads/main/theme1/shindo/theme1_shindo_45.png",
+            "sokuhouURL": "https://raw.githubusercontent.com/gakkousennyoutasu-droid/shindo-icon/refs/heads/main/theme1/sokuhou/theme1_sokuhou_45.png",
+            "shindo": "5-",
+            "code": 45,
+            "zIndex": 500
+        },
+        "46":{
+            "name": "震度5弱以上と推定",
+            "url": "https://raw.githubusercontent.com/gakkousennyoutasu-droid/shindo-icon/refs/heads/main/theme1/shindo/theme1_shindo_46.png",
+            "sokuhouURL": "https://raw.githubusercontent.com/gakkousennyoutasu-droid/shindo-icon/refs/heads/main/theme1/sokuhou/theme1_sokuhou_46.png",
+            "shindo": "5",
+            "code": 46,
+            "zIndex": 530
+        },
+        "50":{
+            "name": "震度5強",
+            "url": "https://raw.githubusercontent.com/gakkousennyoutasu-droid/shindo-icon/refs/heads/main/theme1/shindo/theme1_shindo_50.png",
+            "sokuhouURL": "https://raw.githubusercontent.com/gakkousennyoutasu-droid/shindo-icon/refs/heads/main/theme1/sokuhou/theme1_sokuhou_50.png",
+            "shindo": "5+",
+            "code": 50,
+            "zIndex": 550
+        },
+        "55":{
+            "name": "震度6弱",
+            "url": "https://raw.githubusercontent.com/gakkousennyoutasu-droid/shindo-icon/refs/heads/main/theme1/shindo/theme1_shindo_55.png",
+            "sokuhouURL": "https://raw.githubusercontent.com/gakkousennyoutasu-droid/shindo-icon/refs/heads/main/theme1/sokuhou/theme1_sokuhou_55.png",
+            "shindo": "6-",
+            "code": 55,
+            "zIndex": 600
+        },
+        "60":{
+            "name": "震度6強",
+            "url": "https://raw.githubusercontent.com/gakkousennyoutasu-droid/shindo-icon/refs/heads/main/theme1/shindo/theme1_shindo_60.png",
+            "sokuhouURL": "https://raw.githubusercontent.com/gakkousennyoutasu-droid/shindo-icon/refs/heads/main/theme1/sokuhou/theme1_sokuhou_60.png",
+            "shindo": "6+",
+            "code": 60,
+            "zIndex": 650
+        },
+        "70":{
+            "name": "震度7",
+            "url": "https://raw.githubusercontent.com/gakkousennyoutasu-droid/shindo-icon/refs/heads/main/theme1/shindo/theme1_shindo_70.png",
+            "sokuhouURL": "https://raw.githubusercontent.com/gakkousennyoutasu-droid/shindo-icon/refs/heads/main/theme1/sokuhou/theme1_sokuhou_70.png",
+            "shindo": "7",
+            "code": 70,
+            "zIndex": 700
+        },
+        "0":{
+            "name": "未入電",
+            "url": "https://raw.githubusercontent.com/gakkousennyoutasu-droid/shindo-icon/refs/heads/main/theme1/shindo/theme1_shindo_0.png",
+            "sokuhouURL": null,
+            "shindo": null,
+            "code": 0,
+            "zIndex": 130
+        },
+        "-1":{
+            "name": "不明",
+            "url": "https://raw.githubusercontent.com/gakkousennyoutasu-droid/shindo-icon/refs/heads/main/theme1/shindo/theme1_shindo_-1.png",
+            "sokuhouURL": null,
+            "shindo": null,
+            "code": -1,
+            "zIndex": 100
+        },
+        "singen":{
+            "name": "震源地",
+            "url": "https://raw.githubusercontent.com/gakkousennyoutasu-droid/shindo-icon/refs/heads/main/theme1/singen/theme1_singen_1.png",
+            "sokuhouURL": null,
+            "shindo": null,
+            "code": null,
+            "zIndex": 800
+        }
+    },
+    "theme2":{
+        "10":{
+            "name": "震度1",
+            "url": "https://raw.githubusercontent.com/gakkousennyoutasu-droid/shindo-icon/refs/heads/main/theme2/shindo/theme2_shindo_10.png",
+            "sokuhouURL": "https://raw.githubusercontent.com/gakkousennyoutasu-droid/shindo-icon/refs/heads/main/theme2/sokuhou/theme2_sokuhou_10.png",
+            "shindo": "1",
+            "code": 10,
+            "zIndex": 150
+        },
+        "20":{
+            "name": "震度2",
+            "url": "https://raw.githubusercontent.com/gakkousennyoutasu-droid/shindo-icon/refs/heads/main/theme2/shindo/theme2_shindo_20.png",
+            "sokuhouURL": "https://raw.githubusercontent.com/gakkousennyoutasu-droid/shindo-icon/refs/heads/main/theme2/sokuhou/theme2_sokuhou_20.png",
+            "shindo": "2",
+            "code": 20,
+            "zIndex": 200
+        },
+        "30":{
+            "name": "震度3",
+            "url": "https://raw.githubusercontent.com/gakkousennyoutasu-droid/shindo-icon/refs/heads/main/theme2/shindo/theme2_shindo_30.png",
+            "sokuhouURL": "https://raw.githubusercontent.com/gakkousennyoutasu-droid/shindo-icon/refs/heads/main/theme2/sokuhou/theme2_sokuhou_30.png",
+            "shindo": "3",
+            "code": 30,
+            "zIndex": 300
+        },
+        "40":{
+            "name": "震度4",
+            "url": "https://raw.githubusercontent.com/gakkousennyoutasu-droid/shindo-icon/refs/heads/main/theme2/shindo/theme2_shindo_40.png",
+            "sokuhouURL": "https://raw.githubusercontent.com/gakkousennyoutasu-droid/shindo-icon/refs/heads/main/theme2/sokuhou/theme2_sokuhou_40.png",
+            "shindo": "4",
+            "code": 40,
+            "zIndex": 400
+        },
+        "45":{
+            "name": "震度5弱",
+            "url": "https://raw.githubusercontent.com/gakkousennyoutasu-droid/shindo-icon/refs/heads/main/theme2/shindo/theme2_shindo_45.png",
+            "sokuhouURL": "https://raw.githubusercontent.com/gakkousennyoutasu-droid/shindo-icon/refs/heads/main/theme2/sokuhou/theme2_sokuhou_45.png",
+            "shindo": "5-",
+            "code": 45,
+            "zIndex": 500
+        },
+        "46":{
+            "name": "震度5弱以上と推定",
+            "url": "https://raw.githubusercontent.com/gakkousennyoutasu-droid/shindo-icon/refs/heads/main/theme2/shindo/theme2_shindo_46.png",
+            "sokuhouURL": "https://raw.githubusercontent.com/gakkousennyoutasu-droid/shindo-icon/refs/heads/main/theme2/sokuhou/theme2_sokuhou_46.png",
+            "shindo": "5",
+            "code": 46,
+            "zIndex": 530
+        },
+        "50":{
+            "name": "震度5強",
+            "url": "https://raw.githubusercontent.com/gakkousennyoutasu-droid/shindo-icon/refs/heads/main/theme2/shindo/theme2_shindo_50.png",
+            "sokuhouURL": "https://raw.githubusercontent.com/gakkousennyoutasu-droid/shindo-icon/refs/heads/main/theme2/sokuhou/theme2_sokuhou_50.png",
+            "shindo": "5+",
+            "code": 50,
+            "zIndex": 550
+        },
+        "55":{
+            "name": "震度6弱",
+            "url": "https://raw.githubusercontent.com/gakkousennyoutasu-droid/shindo-icon/refs/heads/main/theme2/shindo/theme2_shindo_55.png",
+            "sokuhouURL": "https://raw.githubusercontent.com/gakkousennyoutasu-droid/shindo-icon/refs/heads/main/theme2/sokuhou/theme2_sokuhou_55.png",
+            "shindo": "6-",
+            "code": 55,
+            "zIndex": 600
+        },
+        "60":{
+            "name": "震度6強",
+            "url": "https://raw.githubusercontent.com/gakkousennyoutasu-droid/shindo-icon/refs/heads/main/theme2/shindo/theme2_shindo_60.png",
+            "sokuhouURL": "https://raw.githubusercontent.com/gakkousennyoutasu-droid/shindo-icon/refs/heads/main/theme2/sokuhou/theme2_sokuhou_60.png",
+            "shindo": "6+",
+            "code": 60,
+            "zIndex": 650
+        },
+        "70":{
+            "name": "震度7",
+            "url": "https://raw.githubusercontent.com/gakkousennyoutasu-droid/shindo-icon/refs/heads/main/theme2/shindo/theme2_shindo_70.png",
+            "sokuhouURL": "https://raw.githubusercontent.com/gakkousennyoutasu-droid/shindo-icon/refs/heads/main/theme2/sokuhou/theme2_sokuhou_70.png",
+            "shindo": "7",
+            "code": 70,
+            "zIndex": 700
+        },
+        "0":{
+            "name": "未入電",
+            "url": "https://raw.githubusercontent.com/gakkousennyoutasu-droid/shindo-icon/refs/heads/main/theme2/shindo/theme2_shindo_0.png",
+            "sokuhouURL": null,
+            "shindo": null,
+            "code": 0,
+            "zIndex": 130
+        },
+        "-1":{
+            "name": "不明",
+            "url": "https://raw.githubusercontent.com/gakkousennyoutasu-droid/shindo-icon/refs/heads/main/theme2/shindo/theme2_shindo_-1.png",
+            "sokuhouURL": null,
+            "shindo": null,
+            "code": -1,
+            "zIndex": 100
+        },
+        "singen":{
+            "name": "震源地",
+            "url": "https://raw.githubusercontent.com/gakkousennyoutasu-droid/shindo-icon/refs/heads/main/theme2/singen/theme2_singen_1.png",
+            "sokuhouURL": null,
+            "shindo": null,
+            "code": null,
+            "zIndex": 800
+        }
+    }
+}
